@@ -39,6 +39,7 @@ jobs:
 
       - name: Build
         run: |
+          sed -i 's/"force_debug": true/"force_debug": false/g' Safe_Reboot_Shutdown.json
           make clean
           make -j$(nproc)
 
